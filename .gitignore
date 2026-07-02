@@ -1,0 +1,30 @@
+# Java
+  target/
+  *.class
+  *.jar
+  *.war
+  .mvn/
+  !.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+  logs/
+  *.log
+
+# Node
+  node_modules/
+  dist/
+  .vite/
+
+  # IDE
+  .idea/
+  .vscode/
+  *.iml
+  .DS_Store
+
+  # Env
+  .env
+  .env.local
+  *.env
+
+# Build
+  build/

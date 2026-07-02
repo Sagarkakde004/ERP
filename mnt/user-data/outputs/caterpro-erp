@@ -1,0 +1,20 @@
+
+# Final complete file count
+echo "=== COMPLETE PROJECT SUMMARY ==="
+echo ""
+echo "Total files: $(find /mnt/user-data/outputs/caterpro-erp -type f | wc -l)"
+echo ""
+echo "Backend Java files:"
+find /mnt/user-data/outputs/caterpro-erp/backend -name "*.java" | \
+  awk -F'/' '{print $NF}' | sort | \
+  awk '{print "  "$0}'
+echo ""
+echo "Frontend files:"
+find /mnt/user-data/outputs/caterpro-erp/frontend/src -type f | \
+  sed 's|.*/frontend/src/||' | sort | \
+  awk '{print "  "$0}'
+echo ""
+echo "Config/Root files:"
+find /mnt/user-data/outputs/caterpro-erp -maxdepth 1 -type f | \
+  awk -F'/' '{print "  "$NF}'
+  
